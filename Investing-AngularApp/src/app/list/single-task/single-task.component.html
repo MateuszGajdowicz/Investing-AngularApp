@@ -1,0 +1,14 @@
+<div class="investmentContainer">
+  <h2>{{ task.name }}</h2>
+  <h2>{{ task.date }}</h2>
+  <h2>{{ task.importance }}</h2>
+  <button (click)="expandTask()">{{ expandedTask === task ? 'Zwiń' : 'Rozwiń' }}</button>
+  <button (click)="deleteTaskEmit()">Usuń</button>
+  <button (click)="selectedTaskEmit()">Edytuj</button>
+</div>
+
+@if (expandedTask===task) {
+
+<h3>{{ task.summary }}</h3>
+
+}

@@ -1,0 +1,25 @@
+@if(selectedTaskInfo){
+<app-edit
+  [selectedTaskInfo]="selectedTaskInfo"
+  (editedTaskInfo)="editTask($event)"
+  (closeEditor)="closeEditor()"
+/>
+
+}
+
+<div class="listContainer">
+  <ul>
+    @for(task of tasks; track task.name){
+    <li>
+      <app-single-investment
+        (selectedTask)="getSelectedTaskInfo($event)"
+        [task]="task"
+        (taskToDelte)="DeleteTask($event)"
+      />
+    </li>
+    }
+  </ul>
+  @if(tasks.length===0){
+  <h1>Nie masz żadnych zadań. Dodaj jakieś</h1>
+  }
+</div>

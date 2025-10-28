@@ -1,0 +1,12 @@
+<div class="filterComponent">
+  <select
+    name=""
+    id=""
+    [(ngModel)]="filterValue"
+    (ngModelChange)="emitFilterSelectValue(filterValue)"
+    [value]="filterValue"
+  >
+    <option value="Data">Data</option>
+    <option value="Priorytet">Priorytet</option>
+  </select>
+</div>

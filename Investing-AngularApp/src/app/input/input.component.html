@@ -1,0 +1,21 @@
+<div class="inputContainer">
+  <div class="inputs">
+    <div class="singleInput">
+      <p>Nazwa zadania</p>
+      <input type="text" [(ngModel)]="TaskName" />
+    </div>
+    <div class="singleInput">
+      <p>Opis Zadania</p>
+      <input type="text" [(ngModel)]="TaskSummary" />
+    </div>
+    <div class="singleInput">
+      <p>Data zadania</p>
+      <input type="text" [(ngModel)]="TaskDate" />
+    </div>
+    <div class="singleInput">
+      <p>Priorytet</p>
+      <input type="number" [(ngModel)]="TaskImportance" />
+    </div>
+  </div>
+  <button (click)="addNewTaskEmit()">Dodaj</button>
+</div>

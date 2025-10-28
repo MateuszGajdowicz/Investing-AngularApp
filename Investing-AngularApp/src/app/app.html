@@ -1,0 +1,4 @@
+<app-header />
+<app-input (newtask)="addNewTask($event)" />
+<app-filter (filterSelect)="filterTasks($event)" />
+<app-list [tasks]="tasks" />

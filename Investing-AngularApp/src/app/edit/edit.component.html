@@ -1,0 +1,14 @@
+<div class="editContainer">
+  <p>Nazwa zadania</p>
+  <input type="text" [value]="selectedTaskInfo.name" [(ngModel)]="editedName" />
+  <p>Opis zadania</p>
+  <input type="text" [value]="selectedTaskInfo.summary" [(ngModel)]="editedSummary" />
+  <p>Data zadania</p>
+  <input type="text" [value]="selectedTaskInfo.date" [(ngModel)]="editedDate" />
+  <p>Priorytet</p>
+  <input type="number" [value]="selectedTaskInfo.importance" [(ngModel)]="editedPriority" />
+  <br />
+  <br />
+  <button (click)="editTaskEmit()">Zapisz</button>
+  <button (click)="closeEditorEmit()">Zamknij</button>
+</div>
